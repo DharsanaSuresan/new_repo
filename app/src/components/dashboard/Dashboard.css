@@ -1,0 +1,17 @@
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 10px;
+}
+
+.appliance-selector {
+  margin-bottom: 10px;
+}
+
+.appliance-selector select {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  width: 250px;
+}
+

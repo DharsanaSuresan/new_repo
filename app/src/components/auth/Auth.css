@@ -1,0 +1,34 @@
+/* Input fields */
+.auth-container input {
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  outline: none;
+}
+
+/* Button */
+.auth-container button {
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  background: var(--pastel-blue);
+  color: #fff;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Button hover */
+.auth-container button:hover {
+  background: var(--pastel-green);
+  color: #fff;
+}
+
+/* Error message */
+.auth-container p {
+  color: var(--pastel-red);
+  font-size: 0.9rem;
+  text-align: center;
+  margin: 0;
+}
+
